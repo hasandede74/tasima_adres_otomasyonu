@@ -1,0 +1,59 @@
+Bu otomasyon programı Bartın Ulus Hasandede İlkokulu müdürü Orhan ALKAN tarafından yapılmıştır.
+
+Programın amacı her yıl Taşımalı eğitim sisteminden silinen mevcut öğrencilerin adres bilgilerinin otomatik olarak yeniden girilmesini sağlamaktır.
+
+Sizden e-okul sisteminde bir sonraki yıl için taşımalı olarak devam edecek öğrencilerin bilgilerinin girmeleri istendiğinde bu veri girişini yapmadan önce 
+- Taşımalı Öğrenci Modülü
+- Diğer Taşıma İşlemleri
+- Öğrenci Planlama Okul işlemleri menüsüne girdikten sonra açılan ekranda
+"Öğrenci Adres Listesi Görüntüle" butonu ile gittiğimiz sayfada yer alan Excel simgesine tıklayarak
+"BARTIN - ULUS -  - Öğrenci Listesi" şeklinde il ve ilçe adıyla gelen .xls dosyasını bilgisayarınıza kaydedin.
+
+Daha sonra e-okulda bir sonraki yıl taşımalı olacak öğrencilerin planlamasını tamamlayın (belki onun içinde bir program yazarım).
+
+Taşımalı modüle geçtiğimizde tüm adres verilerinin sıfırlandığını göreceksiniz.
+
+İndirdiğiniz excel dosyasında gereksiz olan sütunları silerek 
+A	TC
+B	Öğrenci Adı
+C	ADRES_İL
+D	ADRES_ILCE
+E	ADRES_BUCAK
+F	ADRES_KOY
+G	ADRES_MAHALLE
+H	ADRES_MEZRA
+I	FARKLI IL
+J	FARKLI ILCE
+K	FARKLI OKUL
+haline getirip kaydedin.
+
+PROGRAM ÇALIŞTIRMA SEÇENEKLERİ
+1. EN SAĞLIKLI ÇALIŞMA YÖNTEMİDİR... mebbis_otomasyon.py dosyasını Windows PowerShel ile (klasörün içinde sağ tıklayıp Terminalde Aç seçeneği açıp) python mebbis_otomasyon.py komutunu çalıştırarak kullanabilirsiniz. Bu seçenekte bilgisayarınıza bazı ek kütüphaneler yüklenmesi istenebilir (pandas için pip install pandas, tkinter, selenium için pip install selenium, openpyxl için pip install selenium kodlarını Powershel de çalıştırabilirsiniz) çıkacak olan hata kodlarını yapay zekaya da sorarak tamamlayabilirsiniz.
+
+2. KAYDA DEĞER BİR HATAYA RASTLANILMAMIŞTIR... KODLARLA UĞRAŞMAYI SEVMEYENLER BUNU KULLANABİLİR... EXE klasörü içinde yer alan mebbis_otomasyon.exe dosyasını çalıştırarak kullanabilirsiniz.
+
+3. BETA VERSİYON OLUP TAM SAHA TESTLERİ HENÜZ YAPILMAMIŞTIR. SONRAKİ VERSİYONLARDA DAHA STABİL HALE GETİRİLECEKTİR. SETUP klasörü içinde yer alan TAŞIMA_Otomasyonu.exe ile bilgisayarınıza kurulacak olan programı kullanarak.
+
+PROGRAM İLK ÇALIŞTIRMADA BAZI EKLENTİLERİ YÜKLEDİĞİNDEN WEB SAYFANIZI ALGILAMAYABİLİR. BU DURUMDA HATA VERMESİNİ BEKLEYİN PROGRAMI VE CHROME'U KAPATIP İŞLEMLERE YENİDEN BAŞLAYIN. GEREKLİ BEKLEME SÜRESİNİ TANIMLADIM ANCAK BAZEN YAVAŞ BAĞLANTILARDA SAYFANIN TAMAMININ YÜKLENMESİ BİRAZ GECİKEBİLİYOR. EĞER PROGRAM HATA VERİRSE SADECE PROGRAMI KAPATIN (SİYAH EKRAN) CHROME AÇIK KALSIN. PROGRAMI YENİDEN BAŞLATIN CHROME AÇILDIĞINDA AÇILAN SEKMEYİ KAPATARAK ZATEN AÇIK OLAN TAŞIMA MODÜLÜ SEKMESİNE GELİN VE PROGRAMDA ENTER BASARAK DEVAM DEVAM EDİN. %90 İHTİMALLE SORUNUN ÇÖZÜLECEKTİR. EĞER OLMAZ İSE AYNI ADIMLARI BİR KAÇ DEFA DENEYİN.
+
+Programı çalıştırın ve talimatları takip edin...
+1. Sizden excel dosyasını seçmesini istediğinde az önce düzenleyip kaydettiğiniz dosyayı seçin.
+2. Chrome uygulamasını açması için Enter tuşuna basın (Burada tarayıcının program aracılığı ile açılması önemli.)
+3. MEBBİS'e giriş yapıp ardından 
+- Taşımalı Öğrenci Modülüne giderek sırasıyla
+	- Taşımalı Öğrenci Modülü
+	- Diğer Taşıma İşlemleri
+	- Öğrenci Planlama Okul İşlemleri alt menüsünü açın
+	- Açılan ekranda "Sorgula" butonuna basarak listenin açılmasını sağlayın.
+	- Burada tavsiyem fare ile sayfayı bir kaç defa aşağı yukarı çekerek tablonun tam okunur hale gelmesini sağlayın. Hatta bir iki öğrencinin düzenleme butonuna basarak hiç bir değişiklik yapmadan tekrar kapatın.
+4. Liste açıldıktan sonra programa geri dönerek sayfanın açıldığını onaylamak için "Enter" tuşuna basın. Eğer burada chromedriver.exe dosyasını program otomatik olarak bulamazsa sizden bu dosyanı olduğu klasörü seçmenizi isteyecektir. Bu doysa ile ilgili açıklama en altta mevcuttur.
+5. Program ilçe onayı olmayan ve adres bilgisi girilmeyen öğrencileri tarayarak otomatik olarak öğrenci bilgisi düzenle butonuna tıklayarak veri girişinin yapılacağı Popup ekranının açılması sağlar.
+6. Açılan popup menüde yer alan öğrencinin ismi excel dosyasında aranarak bulunur ve öğrencinin adres bilgileri otomatik olarak forma işlenerek kaydedilir.
+7. İşlemler tabloda adres bilgisi ve ilçe onayı olmayan tüm öğrenciler için tekrar eder.
+8. Tüm öğrenciler tamamlandığında istatistiki bilgi vererek programdan çıkmak için Enter tuşuna basılır.
+9. Excel dosyasında güncelleme yapılıp program tekrar kullanılmak istendiğinde modülden ilgili öğrenci/öğrencilerin adres bilgisinin silinmesi gerekmektedir. Yoksa program onları atlayarak herhangi bir işlem yapmaz.
+
+
+
+
+Chrome'da yapılan güncellemeler zaman zaman driver değişikliği gerektirmektedir. 04.04.2026 tarihi itibariyle en güncel Chrome sürümü 146.0.7680.178 olduğundan 146 sürüme uygun driver kullanılmıştır. Program chrome açamadığı durumda kullandığınız chrome sürümünü kontrol ederek uygun driver sürümünü indirerek chromedriver.exe adıyla drivers klasörü içinde yer alan dosya ile değiştiriniz.
